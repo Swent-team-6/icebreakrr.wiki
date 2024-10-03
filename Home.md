@@ -12,49 +12,24 @@
 
 ---
 
-## Table of Contents
+## Explore the Wiki
 
-1. [Global Organization](#global-organization)
-   - Where/When do we meet and for what
-   - Scrum Master and Product Owner turnover
-   - Global roadmap
+1. **[Global Organization](./Global-Organization)**  
+   - **Meeting Schedule**: When and where we meet, and for what purpose.
+   - **Scrum Master and Product Owner**: Details about team roles and their turnovers.
+   - **Global Roadmap**: Key milestones and long-term goals for the project.
 
-2. [Define Process](#define-process)
-   - Code review process and pull request expectations
-   - Communication protocol for complex merges or conflicts
-   - Branch naming conventions (feature/feature-name, bugfix/issue-number, etc.)
-   - Testing protocol
+2. **[Define Process](./Define-Process)**  
+   - **Code Review Process**: Guidelines for submitting and reviewing pull requests.
+   - **Communication Protocol**: How we handle complex merges and conflicts.
+   - **Branch Naming Conventions**: Standardized naming patterns for branches.
+   - **Testing Protocol**: Testing guidelines, including unit tests, mock dependencies, and coverage expectations.
 
-3. [Day-to-Day Planning](#day-to-day-planning)
-   - Meeting recaps
-   - Scrum goals
-   - Time budget for each task
-
+3. **[Day-to-Day Planning](./Day-to-Day-Planning)**  
+   - **Meeting Recaps**: Summaries of key discussions from daily standups and other meetings.
+   - **Scrum Goals**: Definition of sprint goals and alignment with the roadmap.
+   - **Time Budget**: Time allocation for each task to ensure efficiency and focus.
+   
 ---
 
-## Global Organization
-
-This section outlines our meeting schedules, the roles within our Scrum team, and the global roadmap that defines our long-term objectives.
-
----
-
-## Define Process
-
-Here, we define the key workflows that maintain code quality and productivity:
-- A clear code review process with expectations for pull requests.
-- Communication guidelines for handling complex merges and potential conflicts.
-- Branch naming conventions for clarity and consistency.
-- Our approach to testing and ensuring reliability.
-
----
-
-## Day-to-Day Planning
-
-This section covers the day-to-day operations of the team, including:
-- Recaps from our meetings to keep everyone aligned.
-- Our Scrum goals to maintain focus on key tasks.
-- Time budgets to ensure efficient task completion.
-
----
-
-Feel free to explore each section for more details!
+Each section is designed to provide a clear structure and guidance for our team, from the overarching project vision down to daily workflows. Feel free to explore each section for more detailed guidelines and processes!
