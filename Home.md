@@ -32,4 +32,4 @@
    
 ---
 
-Each section is designed to provide a clear structure and guidance for our team, from the overarching project vision down to daily workflows. Feel free to explore each section for more detailed guidelines and processes!
+Feel free to suggest additions or request changes if any part of this wiki is missing or does not meet your expectations.
