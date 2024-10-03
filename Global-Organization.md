@@ -13,7 +13,7 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 
 | Week | Scrum Master      | Product Owner     |
 |------|-------------------|-------------------|
-| 1    | Scrum Master 1     | Product Owner 1   |
+| 1    | TBD     | Product Owner 1   |
 | 2    | Scrum Master 2     | Product Owner 2   |
 | 3    | Scrum Master 3     | Product Owner 3   |
 | 4    | Scrum Master 4     | Product Owner 4   |
