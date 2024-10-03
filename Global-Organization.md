@@ -27,6 +27,6 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 
 
 ## Global Roadmap
-- Milestone 1: Complete the messaging functionality
-- Milestone 2: Implement user safeguards
-- Milestone 3: Launch beta version in [Date]
+- Milestone 1: TDB
+- Milestone 2: TDB
+- Milestone 3: TDB
