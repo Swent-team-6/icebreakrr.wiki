@@ -13,17 +13,17 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 
 | Week | Scrum Master      | Product Owner     |
 |------|-------------------|-------------------|
-| 1    | TBD     | Product Owner 1   |
-| 2    | Scrum Master 2     | Product Owner 2   |
-| 3    | Scrum Master 3     | Product Owner 3   |
-| 4    | Scrum Master 4     | Product Owner 4   |
-| 5    | Scrum Master 5     | Product Owner 5   |
-| 6    | Scrum Master 6     | Product Owner 6   |
-| 7    | Scrum Master 7     | Product Owner 7   |
-| 8    | Scrum Master 8     | Product Owner 8   |
-| 9    | Scrum Master 9     | Product Owner 9   |
-| 10   | Scrum Master 10    | Product Owner 10  |
-| 11   | Scrum Master 11    | Product Owner 11  |
+| 1    | TBD | Valentin |
+| 2    | TBD | TBD |
+| 3    | TBD | TBD |
+| 4    | TBD | TBD |
+| 5    | TBD | TBD |
+| 6    | TBD | TBD |
+| 7    | TBD | TBD |
+| 8    | TBD | TBD |
+| 9    | TBD | TBD |
+| 10   | TBD | TBD |
+| 11   | TBD | TBD |
 
 
 ## Global Roadmap
