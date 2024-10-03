@@ -7,7 +7,7 @@
 ### Tech Stack:
 - **Language**: Kotlin (with Android Studio)
 - **UI Framework**: Jetpack Compose
-- **Backend**: Firebase
+- **Backend**: Firebase (Firestore, Authentication, Functions with TS/node.js)
 - **Architecture**: MVVM (Model-View-ViewModel) pattern
 
 ---
