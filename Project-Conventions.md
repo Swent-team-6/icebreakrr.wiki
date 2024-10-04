@@ -15,7 +15,7 @@ This document outlines the conventions to follow in order to maintain clean, rea
 
 ### Classes & Interfaces
 - **Classes**: Use PascalCase notation. Names should be descriptive, e.g., `MainActivity`, `UserRepository`.
-- **Interfaces**: Prefix interfaces with "I" if necessary to differentiate from classes (optional based on project), but generally interfaces are named like classes without a prefix, e.g., `ToDosRepository`.
+- **Interfaces**: Don't prefix interfaces with "I" to differentiate from classes, interfaces are named like classes without a prefix, e.g., `ToDosRepository`.
 
 ### Variables & Properties
 - **Local Variables**: Use camelCase, e.g., `isLoading`, `userName`.
