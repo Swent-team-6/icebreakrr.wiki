@@ -19,7 +19,7 @@
    - **Scrum Master and Product Owner**: Details about team roles and their turnovers.
    - **Global Roadmap**: Key milestones and long-term goals for the project.
 
-2. **[Define Process](./Define-Process)**  
+2. **[Protocols](./Protocols)**  
    - **Code Review Process**: Guidelines for submitting and reviewing pull requests.
    - **Communication Protocol**: How we handle complex merges and conflicts.
    - **Branch Naming Conventions**: Standardized naming patterns for branches.
