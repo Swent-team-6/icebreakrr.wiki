@@ -1,9 +1,6 @@
 # Week 1 Planning
 
-## Meeting Recap
-
-### Sprint Reviews & Planning
-- **Friday**:
+### Sprint Reviews & Planning (Friday)
   - Notes:
 
 ## Sprint Goals
