@@ -1,6 +1,6 @@
 # Week 1 Planning
 
-### Sprint Reviews & Planning (Friday)
+## Sprint Reviews & Planning (Friday)
   - Notes:
 
 ## Sprint Goals
@@ -12,7 +12,7 @@
 - Date:
   - Notes:
 
-### Bi-Weekly Standups
+## Bi-Weekly Standups
 - **Monday**:
   - Notes:
 - **Thursday**:
