@@ -35,7 +35,7 @@ This document outlines the conventions to follow in order to maintain clean, rea
 - Names should be descriptive to clearly indicate the purpose of the composable, e.g., `ProfilePicture`, `SubmitButton`.
 - Avoid abbreviations unless they are well-known and do not reduce clarity.
 
-### Package Naming
+### Package
 - Use lowercase letters and follow the reverse domain name notation, e.g., `com.example.myapp`.
 - Organize packages by feature or layer, e.g., `com.example.myapp.ui`, `com.example.myapp.data`.
 
