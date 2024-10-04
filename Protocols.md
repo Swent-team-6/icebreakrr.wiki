@@ -2,7 +2,7 @@
 
 This section defines the workflows that maintain code quality and productivity.
 
-# Pull Request Guidelines (Best Practices for Submitting a PR)
+# Pull Request Guidelines
 
 - Code should be tested locally before submission to ensure that everything works as expected.
 - Pull requests should include a **clear and detailed description** of the changes:
@@ -17,7 +17,7 @@ This section defines the workflows that maintain code quality and productivity.
 
 ---
 
-# Pull Request Review Guidelines (Best Practices for Reviewing a PR)
+# Pull Request Review Guidelines
 
 - **Reviewer Rotation**: Each PR must be reviewed by at least **two different team members**, and reviewers should rotate for every PR. This ensures that each developer's PR is reviewed by different people than their previous one, providing diverse perspectives on the code.
 - **Choice of Reviewer**: The developer submitting the PR has the option to **choose one of the two reviewers** if the selected reviewer has specific knowledge or involvement related to the code being reviewed. The second reviewer will be assigned by rotation.
