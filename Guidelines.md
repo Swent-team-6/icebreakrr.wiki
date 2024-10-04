@@ -1,4 +1,4 @@
-# Protocols
+# Guidelines
 
 This section defines the workflows that maintain code quality and productivity.
 
