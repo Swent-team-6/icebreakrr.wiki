@@ -45,4 +45,4 @@ This section defines the workflows that maintain code quality and productivity.
 - All new features must include unit tests using JUnit.
 - Use MockK for mocking dependencies during tests.
 - Test coverage should not decrease after a pull request is merged.
-- - TODO: COMPLETE
+- TODO: COMPLETE
