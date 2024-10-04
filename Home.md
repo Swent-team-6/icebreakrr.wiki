@@ -30,7 +30,7 @@
    - **Scrum Goals**: Definition of sprint goals and alignment with the roadmap.
    - **Time Budget**: Time allocation for each task to ensure efficiency and focus.
 
-4. **[Coding and Naming Conventions](./Coding-Naming-Conventions)**  
+4. **[Project Convention](./Projet-conventions)**  
    - **File Naming**: Rules for naming files, classes, and functions.
    - **Variable Naming**: Conventions for variables, constants, and properties.
    - **Formatting and Spacing**: Best practices for indentation, braces, and line length.
