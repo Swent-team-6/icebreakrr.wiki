@@ -25,7 +25,7 @@
    - **Branch Naming Conventions**: Standardized naming patterns for branches.
    - **Testing Protocol**: Testing guidelines, including unit tests, mock dependencies, and coverage expectations.
 
-3. **[Day-to-Day Planning](./Day-to-Day-Planning)**  
+3. **[Weekly Planning](./Weekly-Planning)**  
    - **Meeting Recaps**: Summaries of key discussions from daily standups and other meetings.
    - **Scrum Goals**: Definition of sprint goals and alignment with the roadmap.
    - **Time Budget**: Time allocation for each task to ensure efficiency and focus.
