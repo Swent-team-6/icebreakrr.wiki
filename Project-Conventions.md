@@ -91,7 +91,7 @@ This document outlines the conventions to follow in order to maintain clean, rea
 
 ### Code Formatting
 - Use the built-in formatter in Android Studio to maintain consistent formatting.
-- Reformat code before committing changes to ensure consistent style.
+- Reformat code before committing changes to ensure consistent style : optimize code + reformat code + ktfmtFormat
 
 ## 4. Commenting & Documentation
 
