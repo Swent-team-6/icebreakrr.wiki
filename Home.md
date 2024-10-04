@@ -29,7 +29,13 @@
    - **Meeting Recaps**: Summaries of key discussions from daily standups and other meetings.
    - **Scrum Goals**: Definition of sprint goals and alignment with the roadmap.
    - **Time Budget**: Time allocation for each task to ensure efficiency and focus.
-   
+
+4. **[Coding and Naming Conventions](./Coding-Naming-Conventions)**  
+   - **File Naming**: Rules for naming files, classes, and functions.
+   - **Variable Naming**: Conventions for variables, constants, and properties.
+   - **Formatting and Spacing**: Best practices for indentation, braces, and line length.
+   - **Jetpack Compose Best Practices**: Guidance for managing state, recomposition, and more in Compose.
+
 ---
 
 Feel free to suggest additions or request changes if any part of this wiki is missing or does not meet your expectations.
