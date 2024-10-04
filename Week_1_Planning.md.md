@@ -4,7 +4,7 @@
 
 ### Sprint Reviews & Planning
 - **Friday**:
-  - Notes: TBD
+  - Notes:
 
 ## Sprint Goals
 - Goal 1:
@@ -17,9 +17,9 @@
 
 ### Bi-Weekly Standups
 - **Monday**:
-  - Notes: TBD
+  - Notes:
 - **Thursday**:
-  - Notes: TBD
+  - Notes:
 
 ## Sprint Retrospective
 - Date:
