@@ -2,15 +2,9 @@
 
 ## Meeting Recap
 
-### Bi-Weekly Standups
-- **Every Monday**:
-  - Notes:
-- **Every Thursday**:
-  - Notes:
-
 ### Sprint Reviews & Planning
-- **Every Friday**:
-  - Notes:
+- **Friday**:
+  - Notes: TBD
 
 ## Sprint Goals
 - Goal 1:
@@ -21,9 +15,11 @@
 - Date:
   - Notes:
 
-## Daily Scrum
-- **Every Day**:
-  - Notes:
+### Bi-Weekly Standups
+- **Monday**:
+  - Notes: TBD
+- **Thursday**:
+  - Notes: TBD
 
 ## Sprint Retrospective
 - Date:
