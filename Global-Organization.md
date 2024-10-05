@@ -3,7 +3,7 @@
 This section outlines our meeting schedules, the roles within our Scrum team, and the global roadmap that defines our long-term objectives.
 
 ## Meeting Schedule
-- **Bi-Weekly Standups:** Every Monday at 10 AM in **TBD**
+- **Bi-Weekly Standups:** Every Monday at 11 AM in Bulle Rolex 
 - **Sprint Working Session:** Every Wednesday at 14 PM in **TBD**
 - **Bi-Weekly Standups:** Every Thursday at 9 PM on Discord
 - **Sprint reviews & planning:** Every Friday at 11 AM in MA A1 10. 
