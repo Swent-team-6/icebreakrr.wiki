@@ -14,7 +14,7 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 | Week | Scrum Master      | Product Owner     |
 |------|-------------------|-------------------|
 | 1    | Louis  | Valentin |
-| 2    | TBD | TBD |
+| 2    | Botond | jan |
 | 3    | TBD | TBD |
 | 4    | TBD | TBD |
 | 5    | TBD | TBD |
