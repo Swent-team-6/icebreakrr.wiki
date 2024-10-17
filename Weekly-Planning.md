@@ -6,7 +6,7 @@
 
 ### Stand-Up Minutes:
 
-[Maximo](https://docs.google.com/spreadsheets/d/1oErV4Pq4vMImZieFt5hSh1c9J1AF2w-yC--s5GrdqSA/edit?usp=drive_link)
+⮕ [Maximo](https://docs.google.com/spreadsheets/d/1oErV4Pq4vMImZieFt5hSh1c9J1AF2w-yC--s5GrdqSA/edit?usp=drive_link)
 [Botond](https://docs.google.com/spreadsheets/d/1LgERfyY15CUFJslHYHzaBO5QKh12TAdaJO00RW-m1vo/edit?usp=drive_link)
 [Samuel](https://docs.google.com/spreadsheets/d/1bhRyZFZMfaMYz7bj0kC4wyaXsDi0Rxd6cbb9sJhdV54/edit?usp=drive_link)
 [Valentin](https://docs.google.com/spreadsheets/d/1Fg-xskecN-zihc3zT05SSBLEIIrmUhtvwq-DN1Y_0L0/edit?usp=drive_link)
