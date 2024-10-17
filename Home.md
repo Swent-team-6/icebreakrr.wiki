@@ -35,7 +35,7 @@ https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-i
    - **Branch Naming Conventions**: Standardized naming patterns for branches.
    - **Testing Protocol**: Testing guidelines, including unit tests, mock dependencies, and coverage expectations.
 
-3. **[Scrum documents](./Weekly-Planning)**  
+3. **[Scrum documents](./Scrum-documents)**  
    - **Team Retrospective**: Team review of successes and areas to improve.
    - **Stand-Up Minutes**: Summaries of key discussions from daily standups and other meetings.
    - **Individual retrospective**: Personal reflection on progress and challenges.
