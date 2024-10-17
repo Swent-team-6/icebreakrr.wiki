@@ -35,10 +35,10 @@ https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-i
    - **Branch Naming Conventions**: Standardized naming patterns for branches.
    - **Testing Protocol**: Testing guidelines, including unit tests, mock dependencies, and coverage expectations.
 
-3. **[Weekly Planning](./Weekly-Planning)**  
-   - **Meeting Recaps**: Summaries of key discussions from daily standups and other meetings.
-   - **Scrum Goals**: Definition of sprint goals and alignment with the roadmap.
-   - **Time Budget**: Time allocation for each task to ensure efficiency and focus.
+3. **[Scrum documents](./Weekly-Planning)**  
+   - **Stand-Up Minutes**: Summaries of key discussions from daily standups and other meetings.
+   - **Team Retrospective**: Team review of successes and areas to improve.
+   - **Individual retrospective**: Personal reflection on progress and challenges.
 
 4. **[Project Conventions](./Project-conventions)**  
    - **File Naming**: Rules for naming files, classes, and functions.
