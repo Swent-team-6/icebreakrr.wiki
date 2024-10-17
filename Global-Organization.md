@@ -15,7 +15,7 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 |------|-------------------|-------------------|
 | 1    | Louis  | Valentin |
 | 2    | Botond | Jan |
-| 3    | TBD | TBD |
+| 3    | Valentin | TBD |
 | 4    | TBD | TBD |
 | 5    | TBD | TBD |
 | 6    | TBD | TBD |
@@ -25,8 +25,3 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 | 10   | TBD | TBD |
 | 11   | TBD | TBD |
 
-
-## Global Roadmap
-- Milestone 1: TDB
-- Milestone 2: TDB
-- Milestone 3: TDB
