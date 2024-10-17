@@ -1,10 +1,10 @@
 ### Team Retrospective:
-⮕ https://docs.google.com/spreadsheets/d/1mRIQ3F7R99cYM4zU0l74wPZn7b24tlSunhrRxkAlzII/edit?gid=2104623826#gid=2104623826
+⮕ https://docs.google.com/spreadsheets/d/1mRIQ3F7R99cYM4zU0l74wPZn7b24tlSunhrRxkAlzII/edit?usp=drive_link
 
 ### Stand-Up Minutes:
-⮕ https://docs.google.com/spreadsheets/d/1K9bnFUs6ZHhH5KM-TbFUo4rrJ7V6Tg1keFJZE46NuYU/edit?gid=0#gid=0
+⮕ https://docs.google.com/spreadsheets/d/1K9bnFUs6ZHhH5KM-TbFUo4rrJ7V6Tg1keFJZE46NuYU/edit?usp=drive_link
 
-### Stand-Up Minutes:
+### Individual retrospective:
 
 ⮕ [Maximo](https://docs.google.com/spreadsheets/d/1oErV4Pq4vMImZieFt5hSh1c9J1AF2w-yC--s5GrdqSA/edit?usp=drive_link)
 [Botond](https://docs.google.com/spreadsheets/d/1LgERfyY15CUFJslHYHzaBO5QKh12TAdaJO00RW-m1vo/edit?usp=drive_link)
