@@ -36,8 +36,8 @@ https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-i
    - **Testing Protocol**: Testing guidelines, including unit tests, mock dependencies, and coverage expectations.
 
 3. **[Scrum documents](./Weekly-Planning)**  
-   - **Stand-Up Minutes**: Summaries of key discussions from daily standups and other meetings.
    - **Team Retrospective**: Team review of successes and areas to improve.
+   - **Stand-Up Minutes**: Summaries of key discussions from daily standups and other meetings.
    - **Individual retrospective**: Personal reflection on progress and challenges.
 
 4. **[Project Conventions](./Project-conventions)**  
