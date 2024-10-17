@@ -13,6 +13,9 @@ https://excalidraw.com/#json=EUXqCOR5AhAxMhOnA_kfF,vO2Xrg5kUmnBWvAA3uEevQ
 ### Figma:
 https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-id=21-10&node-type=canvas&t=FfZGVcuO9BptD4V1-0
 
+### Figma M1 Version:
+https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=6879196338&node-id=21-9&node-type=canvas&t=qgWXIEWtSg2Ul60b-0
+
 ### Tech Stack:
 - **Language**: Kotlin (with Android Studio)
 - **UI Framework**: Jetpack Compose
