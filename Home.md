@@ -5,8 +5,7 @@
 **Icebreakrr** is an app that enables users to communicate with others in close proximity. Its first use case is for newcomers in a neighborhood who want to start a conversation or "break the ice" with their neighbors. By using the app, users can send private messages to those nearby. To ensure a positive experience, the app includes safeguards to prevent misuse and unwanted interactions.
 
 ### Scrum process documents:
-https://docs.google.com/spreadsheets/d/1mRIQ3F7R99cYM4zU0l74wPZn7b24tlSunhrRxkAlzII/edit?gid=2104623826#gid=2104623826
-https://docs.google.com/spreadsheets/d/1K9bnFUs6ZHhH5KM-TbFUo4rrJ7V6Tg1keFJZE46NuYU/edit?gid=0#gid=0
+[Scrum documents](./Scrum-documents)
 
 ### Architecture diagram:
 https://excalidraw.com/#json=EUXqCOR5AhAxMhOnA_kfF,vO2Xrg5kUmnBWvAA3uEevQ
