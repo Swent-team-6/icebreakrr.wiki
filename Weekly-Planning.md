@@ -1,17 +1,15 @@
-# Weekly Planning
+### Team Retrospective:
+⮕ https://docs.google.com/spreadsheets/d/1mRIQ3F7R99cYM4zU0l74wPZn7b24tlSunhrRxkAlzII/edit?gid=2104623826#gid=2104623826
 
-Below is a table containing links to the weekly plans. Click on the corresponding week to view the detailed planning for that week.
+### Stand-Up Minutes:
+⮕ https://docs.google.com/spreadsheets/d/1K9bnFUs6ZHhH5KM-TbFUo4rrJ7V6Tg1keFJZE46NuYU/edit?gid=0#gid=0
 
-| Week | Dates | Link |
-|------|-------|------|
-| Week 1 | 11/04/2024 - 19/04/2024 | [Week 1 Planning](./Week-1-Planning) |
-| Week 2 | 19/04/2024 - 26/04/2024 | [Week 2 Planning](./Week-2-Planning) |
-| Week 3 | 26/04/2024 - 03/05/2024 | [Week 3 Planning](./Week-3-Planning) |
-| Week 4 | 03/05/2024 - 10/05/2024 | [Week 4 Planning](./Week-4-Planning) |
-| Week 5 | 10/05/2024 - 17/05/2024 | [Week 5 Planning](./Week-5-Planning) |
-| Week 6 | 17/05/2024 - 24/05/2024 | [Week 6 Planning](./Week-6-Planning) |
-| Week 7 | 24/05/2024 - 31/05/2024 | [Week 7 Planning](./Week-7-Planning) |
-| Week 8 | 31/05/2024 - 07/06/2024 | [Week 8 Planning](./Week-8-Planning) |
-| Week 9 | 07/06/2024 - 14/06/2024 | [Week 9 Planning](./Week-9-Planning) |
-| Week 10 | 14/06/2024 - 21/06/2024 | [Week 10 Planning](./Week-10-Planning) |
-| Week 11 | 21/06/2024 - 28/06/2024 | [Week 11 Planning](./Week-11-Planning) |
+### Stand-Up Minutes:
+
+[Maximo](https://docs.google.com/spreadsheets/d/1oErV4Pq4vMImZieFt5hSh1c9J1AF2w-yC--s5GrdqSA/edit?usp=drive_link)
+[Botond](https://docs.google.com/spreadsheets/d/1LgERfyY15CUFJslHYHzaBO5QKh12TAdaJO00RW-m1vo/edit?usp=drive_link)
+[Samuel](https://docs.google.com/spreadsheets/d/1bhRyZFZMfaMYz7bj0kC4wyaXsDi0Rxd6cbb9sJhdV54/edit?usp=drive_link)
+[Valentin](https://docs.google.com/spreadsheets/d/1Fg-xskecN-zihc3zT05SSBLEIIrmUhtvwq-DN1Y_0L0/edit?usp=drive_link)
+[Jan](https://docs.google.com/spreadsheets/d/1gZzD0GB3Ni1vLqCg5RrlxV3QeNcdTloxSiNDvZMuDn4/edit?usp=drive_link)
+[Louis](https://docs.google.com/spreadsheets/d/1GQH0AEL-o1vkoX4MFvJG6sk3BP9omaYdzOcerb2jDs4/edit?usp=drive_link)
+[Arthur](https://docs.google.com/spreadsheets/d/1Hjs9R8REDS3WoaJamPmIYZlFXY9_dOM_s-FF5VtsGHE/edit?usp=drive_link)
