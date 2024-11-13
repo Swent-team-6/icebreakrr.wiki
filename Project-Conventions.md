@@ -74,12 +74,13 @@ This document outlines the conventions to follow in order to maintain clean, rea
 
 ### Declaration Order
 - Follow this order of declaration in a Kotlin class or file:
-  1. Constant properties
-  2. Instance properties
-  3. Lifecycle methods (in activities or fragments)
-  4. Public methods
-  5. Private methods
-  6. Companion objects
+  1. Companion objects
+  2. Constant properties
+  3. Instance properties
+  4. Lifecycle methods (in activities or fragments)
+  5. Public methods
+  6. Private methods
+
 
 ### Explicit Types
 - Always declare return types for public functions.
