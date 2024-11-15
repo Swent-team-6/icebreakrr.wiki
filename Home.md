@@ -17,7 +17,7 @@ https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-i
 https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=6879196338&node-id=21-9&node-type=canvas&t=qgWXIEWtSg2Ul60b-0
 
 ### Figma M2 Version:
-https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=2151026295993435057&node-id=21-10&node-type=canvas&t=U9pyUM96BhbPMFMK-0
+https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=2151131897396137126&node-id=21-9&node-type=canvas&t=WkdePNwcquE8suuM-0
 
 ### Tech Stack:
 - **Language**: Kotlin (with Android Studio)
