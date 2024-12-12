@@ -18,10 +18,9 @@ This section outlines our meeting schedules, the roles within our Scrum team, an
 | 3    | Valentin | Maximo |
 | 4    | Samuel | Arthur |
 | 5    | Maximo | Botond |
-| 6    | TBD | TBD |
-| 7    | TBD | TBD |
-| 8    | TBD | TBD |
-| 9    | TBD | TBD |
-| 10   | TBD | TBD |
-| 11   | TBD | TBD |
+| 6    | Jan | Louis |
+| 7    | TBD | Valentin|
+| 8    | Botond | Samuel |
+| 9    | Maximo | Louis |
+| 10   | Valentin | Arthur |
 
