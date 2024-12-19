@@ -8,7 +8,7 @@
 [Scrum documents](./Scrum-documents)
 
 ### Architecture diagram:
-https://excalidraw.com/#json=xr8nIGOyFCQl1ITXszMxX,HQjWMof_Uxx4vO8OCieNZw
+https://excalidraw.com/#json=UHSCsNg6bnPZTBE0mmx34,Fj4_GcyW0nT7Px84_37y-w
 
 ### Figma:
 https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?node-id=21-10&node-type=canvas&t=FfZGVcuO9BptD4V1-0
