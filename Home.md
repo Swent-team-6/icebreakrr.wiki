@@ -19,6 +19,9 @@ https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?versio
 ### Figma M2 Version:
 https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=2151131897396137126&node-id=21-9&node-type=canvas&t=WkdePNwcquE8suuM-0
 
+### Figma M3 Version:
+https://www.figma.com/design/eCJ4gIM5Yq8mz8Fblrk8Yb/IceBreakrr-App-Mockup?version-id=2163937681701519855&node-id=0-1&p=f&viewport=149%2C236%2C0.23&t=YiFSiE5c6rvwA2vT-0
+
 ### Tech Stack:
 - **Language**: Kotlin (with Android Studio)
 - **UI Framework**: Jetpack Compose
